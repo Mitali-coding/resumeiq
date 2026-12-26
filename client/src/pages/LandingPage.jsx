@@ -305,34 +305,6 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Recruiter CTA Banner */}
-      <section id="recruiter" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-brand-600 via-violet-600 to-indigo-700 p-8 text-white shadow-glow sm:p-12">
-          <div className="relative z-10 flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
-            <div className="max-w-2xl">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-medium backdrop-blur">
-                <Users className="h-3.5 w-3.5" />
-                Recruiter Mode
-              </span>
-              <h2 className="mt-4 text-2xl font-bold tracking-tight sm:text-4xl">
-                Hiring? Rank 20 resumes against one JD in under a minute.
-              </h2>
-              <p className="mt-3 text-sm leading-relaxed text-indigo-100 sm:text-base">
-                Create a recruiter account to batch-upload candidate resumes, filter by match score
-                or skill, shortlist or reject in one click, compare top picks side-by-side, and
-                export clean CSVs.
-              </p>
-            </div>
-            <Link to="/register?role=recruiter">
-              <Button variant="secondary" size="lg" className="shrink-0 bg-white text-brand-700 hover:bg-indigo-50">
-                Start hiring smarter
-                <ArrowRight className="h-4 w-4" />
-              </Button>
-            </Link>
-          </div>
-        </div>
-      </section>
-
       {/* Footer */}
       <footer className="border-t border-slate-200/70 py-10 dark:border-white/[0.06]">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6 lg:px-8">

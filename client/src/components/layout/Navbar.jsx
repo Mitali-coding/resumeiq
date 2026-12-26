@@ -43,12 +43,6 @@ export default function Navbar() {
           >
             How it works
           </a>
-          <a
-            href="/#recruiter"
-            className="text-sm font-medium text-slate-600 transition hover:text-slate-900 dark:text-slate-400 dark:hover:text-white"
-          >
-            Recruiters
-          </a>
         </nav>
 
         {/* Actions */}
